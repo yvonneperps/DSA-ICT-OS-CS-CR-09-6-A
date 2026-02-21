@@ -1,0 +1,31 @@
+CLASS Browser
+    VARIABLE current ← null
+
+    METHOD visit(url)
+        CREATE newPage ← PageNode(url)
+        IF current IS NOT null THEN
+            current.next ← newPage
+            newPage.prev ← current
+        ENDIF
+        current ← newPage
+        PRINT "Visited: " + url
+    END METHOD
+
+    METHOD back()
+        IF current IS NOT null AND current.prev IS NOT null THEN
+            current ← current.prev
+            PRINT "Back to: " + current.url
+        ELSE
+            PRINT "No previous page"
+        ENDIF
+    END METHOD
+
+    METHOD forward()
+        IF current IS NOT null AND current.next IS NOT null THEN
+            current ← current.next
+            PRINT "Forward to: " + current.url
+        ELSE
+            PRINT "No forward page"
+        ENDIF
+    END METHOD
+END CLASS

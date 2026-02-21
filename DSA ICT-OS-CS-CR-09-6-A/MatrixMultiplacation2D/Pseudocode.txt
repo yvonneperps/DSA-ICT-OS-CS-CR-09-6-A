@@ -1,0 +1,18 @@
+START
+
+Initialize matrix A
+Initialize matrix B
+
+Create matrix C with size of rows of A and columns of B
+
+FOR i from 0 to rows of A
+   FOR j from 0 to columns of B
+      FOR k from 0 to rows of B
+         C[i][j] = C[i][j] + (A[i][k] * B[k][j])
+      END FOR
+   END FOR
+END FOR
+
+Display matrix C
+
+END

@@ -1,0 +1,31 @@
+START
+
+Create ProcessNode with id and next
+
+Create RoundRobin class with head and tail
+
+FUNCTION addProcess(id)
+   Create new node
+   IF list empty
+      head = tail = node
+      tail.next = head
+   ELSE
+      tail.next = node
+      tail = node
+      tail.next = head
+END FUNCTION
+
+FUNCTION execute
+   temp = head
+   REPEAT fixed number of times
+      print temp.id
+      move temp to next
+      delay execution
+END FUNCTION
+
+MAIN
+   Create RoundRobin object
+   Add processes
+   Execute Round Robin
+
+END

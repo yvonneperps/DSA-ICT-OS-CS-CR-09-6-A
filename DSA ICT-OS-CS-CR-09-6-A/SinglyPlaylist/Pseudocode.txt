@@ -1,0 +1,35 @@
+START
+
+Create Song class
+Create SongNode class
+
+Create Playlist with head node
+
+FUNCTION addSong(song)
+   Create new node
+   IF head is NULL
+      head = new node
+   ELSE
+      traverse to last node
+      attach new node
+END FUNCTION
+
+FUNCTION playAll
+   current = head
+   WHILE current not NULL
+      playSong(current.song)
+      current = current.next
+   END WHILE
+END FUNCTION
+
+FUNCTION playSong(song)
+   Display song details
+   Pause program for duration
+END FUNCTION
+
+MAIN
+   Create playlist
+   Add songs
+   Play playlist
+
+END
